@@ -67,7 +67,7 @@ class _InputScreenState extends State<InputScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('Text previewer')),
+      appBar: AppBar(title: const Text('Input screen')),
       body: Center(
           child: SingleChildScrollView(
             padding: const EdgeInsets.all(24),
